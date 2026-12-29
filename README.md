@@ -33,6 +33,14 @@ The current MVP renders the recorded `updated`/`path` pair and will show any old
 
 Binary references such as spreadsheets can be stored under `documents/` and linked in exactly the same way. The supplied downstream workbook is preserved at `documents/downstream/Summary-Downstream-v1.0-20260707.xlsx`.
 
+## My requirements
+
+`requirements.html` is a personal requirement tracker: a list with status, priority, owner and last-updated date, a detail page with a dated update history, and add/edit forms.
+
+- Entries are saved in the browser's local storage. They are not written to this repository and are not visible to anyone else who opens the page.
+- Clearing the browser's site data deletes them. Use **Download backup** regularly, and **Restore backup** to move to another browser. Restoring merges: nothing is removed, and the newer copy of a requirement wins.
+- Do not commit backup files here if they contain internal information.
+
 ## Validation
 
 The portal has no build step. Basic validation can be run with:
